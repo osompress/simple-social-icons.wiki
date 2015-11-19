@@ -19,7 +19,7 @@ These are the most common reasons we see for broken icons:
 3. **Your font files are not loading due to your server's [HTTP access control](https://developer.mozilla.org/en-US/docs/Web/HTTP/Access_control_CORS) rules.**
 
     - This can happen if you are serving font files from a different domain to the one you see in your browser address bar, after moving a site between two domains or launching from a staging version.
-    - You will typically see a warning in your [browser's console](http://webmasters.stackexchange.com/a/77337/7198).
+    - You will typically see a warning about “cross-origin resource sharing” in your [browser's console](http://webmasters.stackexchange.com/a/77337/7198).
     - Go to Settings → General and make sure that your WordPress Address and Site Address are the same.
     - Make sure that you redirect the `www` version of your site to the non-www version (or vice-versa).
     - Allow cross-origin resource sharing (CORS) by modifying your server or CDN: http://enable-cors.org/server.html
