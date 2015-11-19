@@ -22,6 +22,7 @@ These are the most common reasons we see for broken icons:
     - You will typically see a warning in your [browser's console](http://webmasters.stackexchange.com/a/77337/7198).
     - Go to Settings → General and make sure that your WordPress Address and Site Address are the same.
     - Make sure that you redirect the `www` version of your site to the non-www version (or vice-versa).
+    - Allow cross-origin resource sharing (CORS) by modifying your server or CDN: http://enable-cors.org/server.html
 
 ---
 
