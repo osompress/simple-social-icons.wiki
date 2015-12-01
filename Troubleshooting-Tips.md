@@ -24,16 +24,20 @@ These are the most common reasons we see for broken icons:
     - Make sure that you redirect the `www` version of your site to the non-www version (or vice-versa).
     - Allow cross-origin resource sharing (CORS) by modifying your server or CDN: http://enable-cors.org/server.html
 
+4. **You're using a custom widget area that doesn't include placeholders for ID and classname.**
+
+To use the Simple Social Icons widget in a custom widget area, you will need to make sure that you call `register_sidebar` with the special `%1$s` and `%2$s` placeholders for the ID and classname in the `before_widget` argument: https://codex.wordpress.org/Function_Reference/register_sidebar
+
 ---
 
 The following issues occur rarely, but can be worth checking for if you've already ruled out 1-3 above:
 
-4. **Your site pulls from multiple WordPress installations**
+5. **Your site pulls from multiple WordPress installations**
     - On one occasion a user had multiple installations of WordPress in their root directory; the plugin's stylesheet was loading from their main WordPress installation, but the plugin's PHP files were loading from an old WordPress installation. If you have multiple versions of WordPress installed on your site, it can be worth cleaning them up.
 
-5. **Font files are missing or corrupt, or server permissions are set incorrectly.**
+6. **Font files are missing or corrupt, or server permissions are set incorrectly.**
     - Try reinstalling the plugin via SFTP.
     - Try setting the [correct permissions](http://www.smashingmagazine.com/2014/05/proper-wordpress-filesystem-permissions-ownerships/) on your plugin files.
 
-6. **A ModSecurity rule is preventing your font file from loading**
+7. **A ModSecurity rule is preventing your font file from loading**
     - If none of the tips above help, it's worth checking your server's error logs, and reviewing ModSecurity logs in case they reveal more. Your host may be able to help with this.
