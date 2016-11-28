@@ -1,4 +1,4 @@
-To add an additional icon in Simple Social Icons 2.0+, you can use this code:
+To add an additional SVG icon in Simple Social Icons 2.0+, you can use this code:
 
 ~~~php
 add_filter( 'simple_social_default_profiles', 'custom_add_new_simple_icon' );
