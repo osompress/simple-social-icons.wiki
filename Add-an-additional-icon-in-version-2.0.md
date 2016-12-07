@@ -6,7 +6,7 @@ add_filter( 'simple_social_default_profiles', 'custom_add_new_simple_icon' );
 function custom_add_new_simple_icon( $icons ) {
 	$icons['my-new-icon'] = [
 		'label'   => __( 'My New Icon URI', 'simple-social-icons' ),
-		'pattern' => '<li><a href="%s" %s><svg role="img" class="social-my-new-icon" aria-labelledby="social-my-new-icon"><title id="social-my-new-icon">' . __( 'My new icon', 'simple-social-icons' ) . '</title><use xlink:href="' . esc_url( plugin_dir_url(__FILE__) . 'my.svg#social-my-new-icon' ) . '"></use></svg></a></li>',
+		'pattern' => '<li class="social-my-new-icon"><a href="%s" %s><svg role="img" class="social-my-new-icon-svg" aria-labelledby="social-my-new-icon"><title id="social-my-new-icon">' . __( 'My new icon', 'simple-social-icons' ) . '</title><use xlink:href="' . esc_url( plugin_dir_url(__FILE__) . 'my.svg#social-my-new-icon' ) . '"></use></svg></a></li>',
 	];
 
 	return $icons;
