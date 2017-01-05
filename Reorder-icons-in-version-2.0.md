@@ -8,6 +8,7 @@ function custom_reorder_simple_icons( $icons ) {
 
 	// Set your new order here
 	$new_icon_order = array(
+		'behance'     => '',
 		'bloglovin'   => '',
 		'dribbble'    => '',
 		'email'       => '',
@@ -27,7 +28,6 @@ function custom_reorder_simple_icons( $icons ) {
 		'tumblr'      => '',
 		'twitter'     => '',
 		'vimeo'       => '',
-		'vine'        => '',
 		'xing'        => '',
 		'youtube'     => '',
 	);
