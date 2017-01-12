@@ -11,6 +11,15 @@ function custom_add_new_simple_icon( $icons ) {
 
 	return $icons;
 }
+
+add_filter( 'simple_social_default_styles', 'custom_add_new_icon_default' );
+
+function custom_add_new_icon_default( $defaults ) {
+	$defaults['my-new-icon'] = '';
+
+	return $defaults;
+}
+
 ~~~
 
 You'll need to update:
