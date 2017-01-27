@@ -27,7 +27,7 @@ You'll need to update:
 - 'My New Icon URI' to the label you would like to use in the widget settings.
 - 'social-my-new-icon' to the class you want to use to identify the SVG (it should begin `social-`).
 - 'My new icon' to the screen reader text to use.
-- `plugin_dir_url(__FILE__) . 'my.svg#social-my-icon` to the path of your SVG file, where `social-my-icon` is the ID of the icon in the SVG file, as shown below. (Note that, if you're adding this code to your theme and not to a site-specific plugin, you'll need to replace `plugin_dir_url` with [get_stylesheet_directory_uri](https://codex.wordpress.org/Function_Reference/get_stylesheet_directory_uri)
+- `plugin_dir_url(__FILE__) . 'my.svg#social-my-icon` to the path of your SVG file, where `social-my-icon` is the ID of the icon in the SVG file, as shown below. (Note that, if you're adding this code to your theme and not to a site-specific plugin, you'll need to replace `plugin_dir_url` with [get_stylesheet_directory_uri](https://codex.wordpress.org/Function_Reference/get_stylesheet_directory_uri).)
 
 ### SVG file format
 The above assumes an SVG file format such as this:
