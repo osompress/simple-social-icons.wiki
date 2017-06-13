@@ -1,3 +1,9 @@
+A working sample plugin that shows how to add icons is available here:
+
+https://github.com/nickcernis/ssi-custom-icons
+
+---
+
 To add an additional SVG icon in Simple Social Icons 2.0+, you can use this code:
 
 ~~~php
