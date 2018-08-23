@@ -6,6 +6,7 @@ For developers maintaining this plugin, the process for updating an existing log
 4. Run the SVG through https://jakearchibald.github.io/svgomg/ or similar to minify and strip unneeded attributes.
 5. Update the file in `simple-social-icons/icons/SVG/`. This is provided for reference only.
 6. Update the `<path>` element of the file in `simple-social-icons/symbol-defs.svg`, inside the symbol definition.
+7. Add a class of 'path1' to the new path element, if it doesn't already have one.
 
 For example, when editing symbol-defs.svg with a new periscope logo, the 'path' element here is what you would change:
 
