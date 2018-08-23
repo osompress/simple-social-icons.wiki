@@ -1,6 +1,6 @@
 For developers maintaining this plugin, the process for updating an existing logo looks like this:
 
-1. Obtain an SVG of the new logo.
+1. Obtain a simple vector version of the new logo (ideally an SVG).
 2. Resize it to 32px square using a graphics application.
 3. Export as SVG.
 4. Run the SVG through https://jakearchibald.github.io/svgomg/ or similar to minify and strip unneeded attributes.
