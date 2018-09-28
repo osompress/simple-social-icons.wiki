@@ -1,0 +1,1 @@
+Please follow instructions here: https://github.com/copyblogger/genesis-connect-woocommerce/wiki/Development-instructions
