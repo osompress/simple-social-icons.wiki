@@ -30,7 +30,7 @@ To use the Simple Social Icons widget in a custom widget area, you will need to 
 
 ---
 
-The following issues occur rarely, but can be worth checking for if you've already ruled out 1-3 above:
+The following issues occur rarely, but can be worth checking for if you've already ruled out 1-4 above:
 
 5. **Your site pulls from multiple WordPress installations**
     - On one occasion a user had multiple installations of WordPress in their root directory; the plugin's stylesheet was loading from their main WordPress installation, but the plugin's PHP files were loading from an old WordPress installation. If you have multiple versions of WordPress installed on your site, it can be worth cleaning them up.
